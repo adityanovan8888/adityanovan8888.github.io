@@ -1,4 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Tampilkan ringkasan pendidikan dan pengalaman pada bagian About Me.
+    const aboutDescription = document.querySelector('#about .section-desc');
+    if (aboutDescription) {
+        aboutDescription.textContent = 'Saya lulusan STT STIKMA Internasional Malang, jurusan Teknologi Informasi (2011), dan telah mengajar sejak 2010. Pada 2010–2022, saya mengajar Multimedia dan Teknik Komputer dan Jaringan (TKJ) di SMKS AR-Roudhoh Beji. Sejak 2022, saya mengajar Informatika, Koding, dan Kecerdasan Artifisial di SMKN 1 Purwosari, Pasuruan.';
+    }
+
     // ------------------------------------------------
     // 1. Theme Toggle (Dark / Light Mode)
     // ------------------------------------------------
