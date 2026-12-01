@@ -237,16 +237,6 @@ document.addEventListener('DOMContentLoaded', () => {
         projectLink.replaceWith(placeholder);
     }
 
-    // Folder assets/projects/ dan kedua file PNG yang dirujuk HTML tidak ada di repository.
-    // Ganti kartu gambar yang rusak langsung dengan placeholder, tanpa menunggu event gambar.
-    document.querySelectorAll('.project-image-link').forEach(projectLink => {
-        const image = projectLink.querySelector('img');
-        const imagePath = image?.getAttribute('src') || '';
-        if (imagePath.startsWith('assets/projects/')) {
-            createProjectPlaceholder(projectLink);
-        }
-    });
-
     function showImageFallback(image) {
         if (image.dataset.fallbackShown === 'true') return;
         image.dataset.fallbackShown = 'true';
