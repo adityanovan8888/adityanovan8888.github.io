@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const aboutStyle = document.createElement('style');
         aboutStyle.textContent = `
             #about .section-header { max-width: 820px; }
-            #about .about-description { width: 100%; margin-top: 2px; color: var(--text-muted); text-align: left; font-size: 1rem; line-height: 1.85; }
+            #about .about-description { width: 100%; margin-top: 2px; color: var(--text-muted); text-align: center; text-align-last: center; font-size: 1rem; line-height: 1.85; }
             #about .about-description p + p { margin-top: 1rem; }
             @media (max-width: 576px) {
                 #about .about-description { font-size: .95rem; line-height: 1.75; }
@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.key === 'Escape' && certificateDialog?.open) closeCertificatePreview();
     });
 
-    // Use project placeholders only when an image truly fails to load.
+    // Project image fallback
     function createProjectPlaceholder(projectLink) {
         const card = projectLink.closest('.project-card');
         const projectName = card?.querySelector('.project-title')?.textContent.trim() || 'Proyek';
@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (image.complete && image.naturalWidth === 0) showImageFallback(image);
     });
 
-    // Highlight the active navigation link based on the visible section.
+    // Active navigation
     const sections = document.querySelectorAll('section[id]');
     const navAnchors = document.querySelectorAll('.nav-links a:not(.btn-primary)');
     window.addEventListener('scroll', () => {
