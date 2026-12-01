@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const aboutCopy = document.createElement('div');
         aboutCopy.className = 'about-description';
         aboutCopy.innerHTML = `
-            <p>Pendidik vokasi dan praktisi IT yang lulus dari STT STIKMA Internasional Malang pada 2011 dengan latar belakang bidang teknologi informasi. Memulai perjalanan mengajar pada 2010 di SMKS AR-Roudhoh Beji hingga 2022, mengampu mata pelajaran Multimedia dan Teknik Komputer Jaringan.</p>
-            <p>Sejak 2022, mengajar di SMKN 1 Purwosari, Pasuruan, pada mata pelajaran Informatika, Pemrograman, dan Kecerdasan Artifisial. Berkomitmen menghadirkan pembelajaran berbasis proyek yang relevan dengan dunia industri dan perkembangan teknologi.</p>
+            <p>Pendidik vokasi dan praktisi IT yang lulus dari STT STIKMA Internasional Malang pada 2011 dengan latar belakang bidang Informatika. Memulai perjalanan mengajar pada 2010 di SMKS AR-Roudhoh Beji hingga 2022, mengampu mata pelajaran Multimedia dan Teknik Komputer Jaringan.</p>
+            <p>Sejak 2022, mengajar di SMKN 1 Purwosari, Pasuruan, pada mata pelajaran Informatika, Koding dan Kecerdasan Artifisial. Berkomitmen menghadirkan pembelajaran berbasis proyek yang relevan dengan dunia industri dan perkembangan teknologi.</p>
         `;
         aboutDescription.replaceWith(aboutCopy);
 
