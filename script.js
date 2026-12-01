@@ -219,27 +219,41 @@ document.addEventListener('DOMContentLoaded', () => {
     // ------------------------------------------------
     // 4. Image loading and missing-image fallback
     // ------------------------------------------------
+    function createProjectPlaceholder(projectLink) {
+        const card = projectLink.closest('.project-card');
+        const projectName = card?.querySelector('.project-title')?.textContent.trim() || 'Proyek';
+        const placeholder = document.createElement('div');
+        placeholder.className = 'project-placeholder';
+        placeholder.setAttribute('role', 'img');
+        placeholder.setAttribute('aria-label', `Pratinjau ${projectName} belum tersedia`);
+
+        const name = document.createElement('span');
+        name.className = 'project-placeholder-name';
+        name.textContent = projectName;
+        const note = document.createElement('span');
+        note.className = 'project-placeholder-stack';
+        note.textContent = 'Unggah gambar ke assets/projects/ untuk menampilkan thumbnail';
+        placeholder.append(name, note);
+        projectLink.replaceWith(placeholder);
+    }
+
+    // Folder assets/projects/ dan kedua file PNG yang dirujuk HTML tidak ada di repository.
+    // Ganti kartu gambar yang rusak langsung dengan placeholder, tanpa menunggu event gambar.
+    document.querySelectorAll('.project-image-link').forEach(projectLink => {
+        const image = projectLink.querySelector('img');
+        const imagePath = image?.getAttribute('src') || '';
+        if (imagePath.startsWith('assets/projects/')) {
+            createProjectPlaceholder(projectLink);
+        }
+    });
+
     function showImageFallback(image) {
         if (image.dataset.fallbackShown === 'true') return;
         image.dataset.fallbackShown = 'true';
 
         const projectLink = image.closest('.project-image-link');
         if (projectLink) {
-            const card = projectLink.closest('.project-card');
-            const projectName = card?.querySelector('.project-title')?.textContent.trim() || 'Proyek';
-            const placeholder = document.createElement('div');
-            placeholder.className = 'project-placeholder';
-            placeholder.setAttribute('role', 'img');
-            placeholder.setAttribute('aria-label', `Pratinjau ${projectName} belum tersedia`);
-
-            const name = document.createElement('span');
-            name.className = 'project-placeholder-name';
-            name.textContent = projectName;
-            const note = document.createElement('span');
-            note.className = 'project-placeholder-stack';
-            note.textContent = 'Pratinjau belum tersedia';
-            placeholder.append(name, note);
-            projectLink.replaceWith(placeholder);
+            createProjectPlaceholder(projectLink);
             return;
         }
 
