@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Novan, S. Kom — Pendidik Vokasi & Praktisi IT</title>
+    <meta name="description" content="Portofolio Aditya Novan, pendidik vokasi dan praktisi IT yang berfokus pada pembelajaran berbasis proyek dan pengembangan perangkat lunak.">
+    <!-- Menggunakan Google Fonts: Inter untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode"> <!-- Default ke Light Mode -->
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo / Inisial -->
+            <a href="#home" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">Aditya Novan, S. Kom</span>
+            </a>
+
+            <!-- Menu Navigasi -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mobile-cta">
+                    <a href="#contact" class="btn-primary">Hubungi Saya</a>
+                </li>
+            </ul>
+
+            <!-- Fitur Kanan (Dark Mode, CTA & Hamburger) -->
+            <div class="nav-actions">
+                <!-- Tombol Toggle Dark/Light Mode -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <svg id="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg id="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+                <!-- Tombol CTA Desktop -->
+                <a href="#contact" class="btn-primary desktop-cta">Hubungi Saya</a>
+                <!-- Tombol Hamburger Mobile -->
+                <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Buka menu navigasi" aria-controls="nav-links" aria-expanded="false">
+                    <svg id="icon-hamburger" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg id="icon-close" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            
+            <!-- Kolom Kiri: Teks -->
+            <div class="hero-content">
+                <!-- Badge Kecil -->
+                <div class="badge">
+                    <span class="dot"></span> Pendidik Vokasi • Praktisi IT • Inovator Digital
+                </div>
+
+                <!-- Judul Utama -->
+                <h1 class="hero-title">
+                    Menyelaraskan Edukasi.<br>
+                    Mentransformasi Keahlian IT.<br>
+                    <span class="highlight">Memberdayakan Inovator Masa Depan.</span>
+                </h1>
+
+                <!-- Deskripsi -->
+                <p class="hero-desc">
+                    Sebagai seorang pendidik di Sekolah Menengah Kejuruan (SMK) dengan latar belakang keilmuan Ilmu Komputer, saya berkomitmen memadukan pedagogi aplikatif dengan kemajuan teknologi industri. Berfokus pada pembelajaran berbasis proyek riil untuk mencetak talenta digital yang berdaya saing tinggi, kritis, dan adaptif di era revolusi industri.
+                </p>
+
+                <!-- List Pencapaian Singkat / Kredensial -->
+                <div class="hero-stats">
+                    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Pendidik Vokasi</span>
+                    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Pengembang IT</span>
+                    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Inovator Digital</span>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Foto Profil -->
+            <div class="hero-image-wrapper">
+                <!-- Floating Badge Kiri -->
+                <div class="floating-badge badge-left">
+                    <div class="badge-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <span>Pendidik Vokasi</span>
+                </div>
+
+                <!-- Container Foto dengan efek border/glow -->
+                <div class="image-container">
+                    <img src="assets/img/profile.jpeg" alt="Foto Profil - Aditya Novan, S. Kom" class="profile-photo">              
+                </div>
+
+                <!-- Floating Badge Kanan -->
+                <div class="floating-badge badge-right">
+                    <div class="badge-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <div class="badge-text">
+                        Praktisi IT<br>
+                        <span>Rekayasa Perangkat Lunak</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">About Me</span>
+                <h2 class="section-title">Profil & Latar Belakang</h2>
+                <p class="section-desc">Pendidik SMK dengan latar belakang Sarjana Komputer yang berfokus pada integrasi teknologi informasi dan inovasi pengajaran digital.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TEACHING SECTION -->
+    <section id="teaching" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Teaching</span>
+                <h2 class="section-title">Filosofi & Pengalaman Mengajar</h2>
+                <p class="section-desc">Menerapkan Project-Based Learning (PBL) untuk membimbing siswa memahami pengembangan web, pemrograman, dan kesiapan industri IT.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION -->
+    <section id="skills" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Skills</span>
+                <h2 class="section-title">Keahlian IT & Edukasi</h2>
+                <p class="section-desc">Kombinasi keahlian teknis perangkat lunak, arsitektur web, kurikulum kejuruan, serta metodologi pengajaran adaptif.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Projects</span>
+                <h2 class="section-title">Karya Aplikasi & IT</h2>
+                <p class="section-desc">Beberapa aplikasi pendidikan dan permainan edukasi yang sedang saya kembangkan.</p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <a class="project-image-link" href="assets/projects/binary-blocks.png" target="_blank" rel="noopener noreferrer" aria-label="Buka gambar penuh Binary Blocks di tab baru">
+                        <img class="project-image" src="assets/projects/binary-blocks.png" alt="Tampilan game Binary Blocks dengan papan permainan dan nilai bilangan biner serta desimal">
+                    </a>
+                    <div class="project-content">
+                        <span class="project-badge">Game edukasi</span>
+                        <h3 class="project-title">Binary Blocks</h3>
+                        <p class="project-description">Game puzzle untuk melatih pemahaman bilangan biner dan desimal melalui tantangan menyusun blok.</p>
+                        <div class="project-actions">
+                            <a class="project-action" href="assets/projects/binary-blocks.png" target="_blank" rel="noopener noreferrer">Lihat gambar penuh</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-image-link" href="assets/projects/bitexam-apps-script.png" target="_blank" rel="noopener noreferrer" aria-label="Buka gambar penuh dashboard BitExam di tab baru">
+                        <img class="project-image" src="assets/projects/bitexam-apps-script.png" alt="Dashboard guru BitExam untuk mengelola soal, ujian, jadwal, hasil, dan data siswa">
+                    </a>
+                    <div class="project-content">
+                        <span class="project-badge">Google Apps Script</span>
+                        <h3 class="project-title">BitExam · Google Apps Script</h3>
+                        <p class="project-description">Aplikasi ujian dengan dashboard guru untuk mengelola bank soal, paket ujian, jadwal, hasil, serta data siswa dan kelas.</p>
+                        <div class="project-actions">
+                            <a class="project-action project-action-primary" href="https://script.google.com/macros/s/AKfycbz6e0tnMKDD86E4l0-8vk8SRAUJ9wewZWjaoFUqWhtmKzfQuDm9L4Cq54tsl95RVFN1EA/exec" target="_blank" rel="noopener noreferrer">Uji coba aplikasi</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-placeholder" aria-label="Pratinjau BitExam Laravel 11 belum tersedia">
+                        <span class="project-placeholder-name">BitExam</span>
+                        <span class="project-placeholder-stack">Laravel 11</span>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-badge project-badge-progress">Dalam pengembangan</span>
+                        <h3 class="project-title">BitExam · Laravel 11</h3>
+                        <p class="project-description">Versi BitExam yang dikembangkan menggunakan Laravel 11. Tangkapan layar dan demo akan ditambahkan setelah tersedia.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. RESOURCES SECTION -->
+    <section id="resources" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Resources</span>
+                <h2 class="section-title">Modul, LKPD & Media Ajar</h2>
+                <p class="section-desc">Materi pengajaran praktis, lembar kerja siswa, panduan praktikum lab IT, dan aset belajar yang dapat diakses secara terbuka.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Achievements</span>
+                <h2 class="section-title">Prestasi & Sertifikat</h2>
+                <p class="section-desc">Sertifikat kompetensi, pelatihan teknologi, desain grafis, dan pendidikan yang telah saya ikuti. Arahkan kursor atau pilih thumbnail untuk melihat pratinjau.</p>
+            </div>
+
+            <div class="certificate-grid">
+                <article class="certificate-card">
+                    <button class="certificate-trigger" type="button" aria-haspopup="dialog" aria-label="Lihat sertifikat Computer Operator Technician - DEX Jawa Timur" data-certificate-src="assets/certificates/computer-operator-technician-dex.pdf" data-certificate-type="pdf" data-certificate-title="Computer Operator Technician - DEX Jawa Timur">
+                        <img class="certificate-thumbnail" src="assets/certificates/computer-operator-technician-dex-thumb.jpg" alt="">
+                    </button>
+                    <h3 class="certificate-title">Computer Operator Technician</h3>
+                    <p class="certificate-meta">Digital Talent Academy · DEX Jawa Timur</p>
+                </article>
+
+                <article class="certificate-card">
+                    <button class="certificate-trigger" type="button" aria-haspopup="dialog" aria-label="Lihat sertifikat Junior Graphic Designer - DEX Jawa Timur" data-certificate-src="assets/certificates/junior-graphic-designer-dex.pdf" data-certificate-type="pdf" data-certificate-title="Junior Graphic Designer - DEX Jawa Timur">
+                        <img class="certificate-thumbnail" src="assets/certificates/junior-graphic-designer-dex-thumb.jpg" alt="">
+                    </button>
+                    <h3 class="certificate-title">Junior Graphic Designer</h3>
+                    <p class="certificate-meta">Digital Talent Academy · DEX Jawa Timur</p>
+                </article>
+
+                <article class="certificate-card">
+                    <button class="certificate-trigger" type="button" aria-haspopup="dialog" aria-label="Lihat sertifikat AI Ready ASEAN" data-certificate-src="assets/certificates/ai-class-asean.pdf" data-certificate-type="pdf" data-certificate-title="AI Ready ASEAN - Certificate of Completion">
+                        <img class="certificate-thumbnail" src="assets/certificates/ai-class-asean-thumb.jpg" alt="">
+                    </button>
+                    <h3 class="certificate-title">AI Ready ASEAN</h3>
+                    <p class="certificate-meta">Certificate of Completion · AI Class ASEAN</p>
+                </article>
+
+                <article class="certificate-card">
+                    <button class="certificate-trigger" type="button" aria-haspopup="dialog" aria-label="Lihat sertifikat Pelatihan Nasional Teknik Prompt AI" data-certificate-src="assets/certificates/aditya-novan-certificate.pdf" data-certificate-type="pdf" data-certificate-title="Pelatihan Nasional Teknik Prompt AI">
+                        <img class="certificate-thumbnail" src="assets/certificates/aditya-novan-certificate-thumb.jpg" alt="">
+                    </button>
+                    <h3 class="certificate-title">Teknik Prompt AI</h3>
+                    <p class="certificate-meta">Penulisan, Analisis, dan Kreativitas · 40 JP</p>
+                </article>
+
+                <article class="certificate-card">
+                    <button class="certificate-trigger" type="button" aria-haspopup="dialog" aria-label="Lihat sertifikat Microsoft Certified Educator" data-certificate-src="assets/certificates/microsoft-certified-educator.jpg" data-certificate-type="image" data-certificate-title="Microsoft Certified Educator - Technology Literacy for Educators">
+                        <img class="certificate-thumbnail" src="assets/certificates/microsoft-certified-educator.jpg" alt="">
+                    </button>
+                    <h3 class="certificate-title">Microsoft Certified Educator</h3>
+                    <p class="certificate-meta">Technology Literacy for Educators · 21st Century Learning Design</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">Contact</span>
+                <h2 class="section-title">Mari Berkolaborasi</h2>
+                <p class="section-desc">Tertarik untuk berdiskusi seputar pengembangan kurikulum IT, kolaborasi proyek perangkat lunak, atau pelatihan siswa? Silakan hubungi saya.</p>
+            </div>
+        </div>
+    </section>
+
+    <dialog id="certificate-dialog" class="certificate-dialog" aria-labelledby="certificate-dialog-title">
+        <div class="certificate-dialog-header">
+            <h2 id="certificate-dialog-title" class="certificate-dialog-title"></h2>
+            <button id="certificate-dialog-close" class="certificate-dialog-close" type="button" aria-label="Tutup pratinjau sertifikat">&times;</button>
+        </div>
+        <div id="certificate-dialog-content" class="certificate-dialog-content"></div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
