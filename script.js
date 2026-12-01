@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Cek preferensi tema yang tersimpan di browser
     const savedTheme = localStorage.getItem('theme');
-    
+
     if (savedTheme === 'dark') {
         body.classList.add('dark-mode');
         body.classList.remove('light-mode');
@@ -83,21 +83,18 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Tutup menu saat link navigasi diklik
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', () => {
             closeMobileMenu();
         });
     });
 
-    // Tutup menu saat klik di luar navbar
     document.addEventListener('click', (e) => {
         if (navLinks && mobileToggleBtn && !navLinks.contains(e.target) && !mobileToggleBtn.contains(e.target)) {
             closeMobileMenu();
         }
     });
 
-    // Tutup menu dengan tombol Esc
     document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             closeMobileMenu();
@@ -220,7 +217,72 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ------------------------------------------------
-    // 4. Scrollspy: Highlight Active Nav Link on Scroll
+    // 4. Image loading and missing-image fallback
+    // ------------------------------------------------
+    function showImageFallback(image) {
+        if (image.dataset.fallbackShown === 'true') return;
+        image.dataset.fallbackShown = 'true';
+
+        const projectLink = image.closest('.project-image-link');
+        if (projectLink) {
+            const card = projectLink.closest('.project-card');
+            const projectName = card?.querySelector('.project-title')?.textContent.trim() || 'Proyek';
+            const placeholder = document.createElement('div');
+            placeholder.className = 'project-placeholder';
+            placeholder.setAttribute('role', 'img');
+            placeholder.setAttribute('aria-label', `Pratinjau ${projectName} belum tersedia`);
+
+            const name = document.createElement('span');
+            name.className = 'project-placeholder-name';
+            name.textContent = projectName;
+            const note = document.createElement('span');
+            note.className = 'project-placeholder-stack';
+            note.textContent = 'Pratinjau belum tersedia';
+            placeholder.append(name, note);
+            projectLink.replaceWith(placeholder);
+            return;
+        }
+
+        const certificateButton = image.closest('.certificate-trigger');
+        if (certificateButton) {
+            certificateButton.disabled = true;
+            certificateButton.setAttribute('aria-label', 'Pratinjau sertifikat tidak dapat dimuat');
+            const placeholder = document.createElement('span');
+            placeholder.textContent = 'Pratinjau tidak tersedia';
+            placeholder.style.cssText = 'display:grid;place-items:center;width:100%;height:100%;color:var(--text-muted);font-size:.85rem;text-align:center;';
+            image.replaceWith(placeholder);
+            return;
+        }
+
+        if (image.classList.contains('profile-photo')) {
+            const placeholder = document.createElement('div');
+            placeholder.className = 'profile-photo';
+            placeholder.setAttribute('role', 'img');
+            placeholder.setAttribute('aria-label', image.alt || 'Foto profil tidak tersedia');
+            placeholder.textContent = 'Foto profil tidak tersedia';
+            placeholder.style.cssText = 'display:grid;place-items:center;min-height:280px;padding:24px;background:var(--bg-card);color:var(--text-muted);text-align:center;';
+            image.replaceWith(placeholder);
+        }
+    }
+
+    document.querySelectorAll('img').forEach(image => {
+        const isProfile = image.classList.contains('profile-photo');
+        image.decoding = 'async';
+        if (isProfile) {
+            image.loading = 'eager';
+            image.fetchPriority = 'high';
+        } else {
+            image.loading = 'lazy';
+        }
+
+        image.addEventListener('error', () => showImageFallback(image), { once: true });
+        if (image.complete && image.naturalWidth === 0) {
+            showImageFallback(image);
+        }
+    });
+
+    // ------------------------------------------------
+    // 5. Scrollspy: Highlight Active Nav Link on Scroll
     // ------------------------------------------------
     const sections = document.querySelectorAll('section[id]');
     const navAnchors = document.querySelectorAll('.nav-links a:not(.btn-primary)');
