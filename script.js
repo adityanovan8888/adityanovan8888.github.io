@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const aboutStyle = document.createElement('style');
         aboutStyle.textContent = `
             #about .section-header { max-width: 820px; }
-            #about .about-description { width: 100%; margin-top: 2px; color: var(--text-muted); text-align: center; text-align-last: center; font-size: 1rem; line-height: 1.85; }
+            #about .about-description { width: 100%; margin-top: 2px; color: var(--muted); text-align: center; text-align-last: center; font-size: 1rem; line-height: 1.85; }
             #about .about-description p + p { margin-top: 1rem; }
             @media (max-width: 576px) {
                 #about .about-description { font-size: .95rem; line-height: 1.75; }
@@ -105,28 +105,28 @@ document.addEventListener('DOMContentLoaded', () => {
         skillsStyle.textContent = `
             #skills .section-header { max-width: 820px; }
             #skills .skills-content { margin-top: 38px; }
-            #skills .skills-intro { max-width: 850px; margin: 0 auto 30px; color: var(--text-muted); text-align: center; line-height: 1.8; }
+            #skills .skills-intro { max-width: 850px; margin: 0 auto 30px; color: var(--muted); text-align: center; line-height: 1.8; }
             #skills .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-            #skills .skill-card { position: relative; min-width: 0; padding: 26px; border: 1px solid var(--border-color); border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow); }
-            #skills .skill-number { display: inline-grid; width: 38px; height: 38px; place-items: center; margin-bottom: 16px; border-radius: 12px; background: rgba(143, 82, 155, .12); color: var(--accent-primary); font-size: .85rem; font-weight: 700; }
-            #skills .skill-card h3 { color: var(--text-main); font-size: 1.08rem; line-height: 1.45; }
-            #skills .skill-translation { margin-top: 4px; color: var(--accent-primary); font-size: .84rem; font-weight: 600; line-height: 1.5; }
+            #skills .skill-card { position: relative; min-width: 0; padding: 26px; border: 1px solid var(--border); border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
+            #skills .skill-number { display: inline-grid; width: 38px; height: 38px; place-items: center; margin-bottom: 16px; border-radius: 12px; background: rgba(112, 150, 209, .16); color: var(--accent); font-size: .85rem; font-weight: 700; }
+            #skills .skill-card h3 { color: var(--text); font-size: 1.08rem; line-height: 1.45; }
+            #skills .skill-translation { margin-top: 4px; color: var(--accent); font-size: .84rem; font-weight: 600; line-height: 1.5; }
             #skills .skill-card ul { display: grid; gap: 10px; margin-top: 18px; }
-            #skills .skill-card li { position: relative; padding-left: 20px; color: var(--text-muted); font-size: .9rem; line-height: 1.65; }
-            #skills .skill-card li::before { position: absolute; top: .68em; left: 1px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent-primary); content: ''; }
-            #skills .skill-stack { margin-top: 24px; padding: 28px; border: 1px solid var(--border-color); border-radius: 18px; background: var(--bg-card); box-shadow: var(--shadow); }
+            #skills .skill-card li { position: relative; padding-left: 20px; color: var(--muted); font-size: .9rem; line-height: 1.65; }
+            #skills .skill-card li::before { position: absolute; top: .68em; left: 1px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); content: ''; }
+            #skills .skill-stack { margin-top: 24px; padding: 28px; border: 1px solid var(--border); border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
             #skills .skill-stack-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 18px; }
-            #skills .skill-stack-heading h3 { color: var(--text-main); font-size: 1.15rem; }
+            #skills .skill-stack-heading h3 { color: var(--text); font-size: 1.15rem; }
             #skills .skill-stack-list { display: grid; gap: 0; }
-            #skills .skill-stack-list > div { display: grid; grid-template-columns: minmax(190px, .7fr) 1.7fr; gap: 18px; padding: 14px 0; border-top: 1px solid var(--border-color); }
-            #skills .skill-stack-list dt { color: var(--text-main); font-size: .88rem; font-weight: 700; }
-            #skills .skill-stack-list dd { color: var(--text-muted); font-size: .9rem; line-height: 1.65; }
-            #skills .skill-stack-list dd span, #skills .skills-positioning p span { padding: 0 4px; color: var(--accent-primary); }
-            #skills .skills-positioning { margin-top: 24px; padding: 34px 24px; border: 1px solid var(--border-color); border-radius: 18px; background: linear-gradient(135deg, rgba(143, 82, 155, .12), transparent 75%), var(--bg-card); text-align: center; }
-            #skills .positioning-label { color: var(--accent-primary); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-            #skills .skills-positioning h3 { margin-top: 8px; color: var(--text-main); font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: .08em; }
-            #skills .skills-positioning p { margin-top: 8px; color: var(--text-muted); font-size: .92rem; line-height: 1.7; }
-            #skills .skills-positioning .positioning-tagline { max-width: 680px; margin: 12px auto 0; color: var(--text-main); font-size: .95rem; }
+            #skills .skill-stack-list > div { display: grid; grid-template-columns: minmax(190px, .7fr) 1.7fr; gap: 18px; padding: 14px 0; border-top: 1px solid var(--border); }
+            #skills .skill-stack-list dt { color: var(--text); font-size: .88rem; font-weight: 700; }
+            #skills .skill-stack-list dd { color: var(--muted); font-size: .9rem; line-height: 1.65; }
+            #skills .skill-stack-list dd span, #skills .skills-positioning p span { padding: 0 4px; color: var(--accent); }
+            #skills .skills-positioning { margin-top: 24px; padding: 34px 24px; border: 1px solid var(--border); border-radius: 18px; background: linear-gradient(135deg, rgba(112, 150, 209, .16), transparent 75%), var(--card); text-align: center; }
+            #skills .positioning-label { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+            #skills .skills-positioning h3 { margin-top: 8px; color: var(--text); font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: .08em; }
+            #skills .skills-positioning p { margin-top: 8px; color: var(--muted); font-size: .92rem; line-height: 1.7; }
+            #skills .skills-positioning .positioning-tagline { max-width: 680px; margin: 12px auto 0; color: var(--text); font-size: .95rem; }
             @media (max-width: 720px) {
                 #skills .skills-grid { grid-template-columns: 1fr; gap: 15px; }
                 #skills .skill-card, #skills .skill-stack { padding: 22px; }
@@ -283,7 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
             button.setAttribute('aria-label', 'Pratinjau sertifikat tidak dapat dimuat');
             const placeholder = document.createElement('span');
             placeholder.textContent = 'Pratinjau tidak tersedia';
-            placeholder.style.cssText = 'display:grid;place-items:center;width:100%;height:100%;color:var(--text-muted);font-size:.85rem;text-align:center;';
+            placeholder.style.cssText = 'display:grid;place-items:center;width:100%;height:100%;color:var(--muted);font-size:.85rem;text-align:center;';
             image.replaceWith(placeholder);
         } else if (image.classList.contains('profile-photo')) {
             const placeholder = document.createElement('div');
@@ -291,7 +291,7 @@ document.addEventListener('DOMContentLoaded', () => {
             placeholder.setAttribute('role', 'img');
             placeholder.setAttribute('aria-label', image.alt || 'Foto profil tidak tersedia');
             placeholder.textContent = 'Foto profil tidak tersedia';
-            placeholder.style.cssText = 'display:grid;place-items:center;min-height:280px;padding:24px;background:var(--bg-card);color:var(--text-muted);text-align:center;';
+            placeholder.style.cssText = 'display:grid;place-items:center;min-height:280px;padding:24px;background:var(--card);color:var(--muted);text-align:center;';
             image.replaceWith(placeholder);
         }
     }
