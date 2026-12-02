@@ -1,2 +1,127 @@
-/* Keep the reference layout stylesheet and blue color palette. */
-@import url("https://raw.githubusercontent.com/novanfaza/novanfaza.github.io/d5462184af830500d60e238dd442b44afde38c1e/style.css");
+/* Restore the supplied stylesheet's original layout and recolor it with the requested dark-blue palette. */
+@import url("https://raw.githubusercontent.com/novanfaza/novanfaza.github.io/e01cf707bc6b8f31eabc5bacf96c547b506794e9/style.css");
+
+:root {
+    --blue-deep: #081F5C;
+    --blue-primary: #334EAC;
+    --blue-mid: #7096D1;
+    --blue-pale: #D0E3FF;
+    --blue-ice: #E7F1FF;
+    --blue-white: #F9FCFF;
+
+    --purple-deep: var(--blue-deep);
+    --purple-dark: #193675;
+    --purple-mid: var(--blue-primary);
+    --purple-primary: var(--blue-primary);
+    --purple-light: var(--blue-mid);
+
+    --bg-color: var(--blue-white);
+    --bg-card: #FFFFFF;
+    --text-main: var(--blue-deep);
+    --text-muted: #405579;
+    --border-color: #D0E3F4;
+    --nav-bg: rgba(249, 252, 255, .94);
+
+    --accent-primary: var(--blue-primary);
+    --accent-hover: var(--blue-deep);
+    --accent-text: #FFFFFF;
+    --highlight-color: var(--blue-primary);
+    --badge-bg: #FFFFFF;
+    --badge-border: #D0E3F4;
+    --shadow: 0 10px 30px rgba(8, 31, 92, .09);
+}
+
+body.dark-mode {
+    color-scheme: dark;
+    --bg-color: #020817;
+    --bg-card: #07142F;
+    --text-main: #F9FCFF;
+    --text-muted: #C6D7F3;
+    --border-color: #1B3568;
+    --nav-bg: rgba(2, 8, 23, .96);
+
+    --purple-deep: #07142F;
+    --purple-dark: #10244F;
+    --purple-mid: #193675;
+    --purple-primary: var(--blue-mid);
+    --purple-light: var(--blue-pale);
+
+    --accent-primary: var(--blue-mid);
+    --accent-hover: var(--blue-pale);
+    --accent-text: #020817;
+    --highlight-color: var(--blue-pale);
+    --badge-bg: #09162F;
+    --badge-border: #1B3568;
+    --shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+
+body {
+    min-width: 320px;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+}
+
+.logo-icon {
+    background: var(--accent-primary);
+    color: var(--accent-text);
+}
+
+.btn-primary,
+.hero-actions .btn-primary,
+.project-action-primary {
+    background-color: var(--accent-primary);
+    color: var(--accent-text);
+}
+
+.btn-primary:hover,
+.hero-actions .btn-primary:hover,
+.project-action-primary:hover {
+    background-color: var(--accent-hover);
+    color: var(--accent-text);
+}
+
+.project-placeholder {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(112, 150, 209, .18), transparent 38%),
+        var(--bg-color);
+}
+
+.certificate-dialog::backdrop {
+    background-color: rgba(2, 8, 23, .82);
+}
+
+@media (max-width: 1150px) {
+    .nav-links a:hover,
+    .nav-links a.active {
+        background-color: rgba(51, 78, 172, .10);
+        color: var(--accent-primary);
+    }
+
+    body.dark-mode .nav-links a:hover,
+    body.dark-mode .nav-links a.active {
+        background-color: rgba(208, 227, 255, .10);
+    }
+}
+
+/* Match the JavaScript-rendered skills cards to the blue theme without changing their layout. */
+#skills .skill-number {
+    background: rgba(51, 78, 172, .10) !important;
+    color: var(--accent-primary) !important;
+}
+
+body.dark-mode #skills .skill-number {
+    background: #10244F !important;
+    color: var(--blue-pale) !important;
+}
+
+#skills .skill-card li::before {
+    background: var(--blue-mid) !important;
+}
+
+#skills .skills-positioning {
+    background: linear-gradient(135deg, rgba(112, 150, 209, .14), transparent 75%), var(--bg-card) !important;
+}
+
+body.dark-mode #skills .skills-positioning {
+    background: linear-gradient(135deg, rgba(112, 150, 209, .12), transparent 75%), var(--bg-card) !important;
+}
