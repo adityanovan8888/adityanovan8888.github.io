@@ -1,0 +1,92 @@
+/* Palette inspired by the supplied reference: deep navy, clear blue, and soft icy blues. */
+:root {
+    color-scheme: light;
+    --navy-deep: #0B1F5C;
+    --blue-primary: #334EAC;
+    --blue-mid: #7096D1;
+    --blue-pale: #D0E3FF;
+    --blue-ice: #E7F1FF;
+    --blue-white: #F9FCFF;
+
+    --bg-color: var(--blue-white);
+    --bg-card: #FFFFFF;
+    --text-main: #142746;
+    --text-muted: #4B5D78;
+    --border-color: #D7E4F5;
+    --nav-bg: rgba(249, 252, 255, 0.94);
+
+    --accent-primary: var(--blue-primary);
+    --accent-hover: var(--navy-deep);
+    --accent-text: #FFFFFF;
+    --highlight-color: var(--blue-primary);
+    --badge-bg: #FFFFFF;
+    --badge-border: #D7E4F5;
+    --shadow: 0 10px 30px rgba(11, 31, 92, 0.09);
+}
+
+body.dark-mode {
+    color-scheme: dark;
+    --bg-color: #091735;
+    --bg-card: #10244A;
+    --text-main: #EAF2FF;
+    --text-muted: #B8C9E2;
+    --border-color: #294574;
+    --nav-bg: rgba(9, 23, 53, 0.94);
+
+    --accent-primary: #9BB9E8;
+    --accent-hover: #C5D8F4;
+    --accent-text: #091735;
+    --highlight-color: #A9C5F0;
+    --badge-bg: #142B54;
+    --badge-border: #355581;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero {
+    background: linear-gradient(180deg, #F9FCFF 0%, #E7F1FF 100%);
+}
+
+body.dark-mode .hero {
+    background: linear-gradient(180deg, #091735 0%, #102B5B 100%);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent-primary);
+}
+
+.project-placeholder {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(112, 150, 209, 0.2), transparent 40%),
+        var(--bg-color);
+}
+
+.certificate-dialog::backdrop {
+    background-color: rgba(9, 23, 53, 0.72);
+}
+
+::selection {
+    color: #FFFFFF;
+    background-color: var(--blue-primary);
+}
+
+body.dark-mode ::selection {
+    color: #091735;
+    background-color: #A9C5F0;
+}
+
+@media (max-width: 1150px) {
+    .nav-links a:hover,
+    .nav-links a.active {
+        background-color: rgba(51, 78, 172, 0.1);
+    }
+
+    body.dark-mode .nav-links a:hover,
+    body.dark-mode .nav-links a.active {
+        background-color: rgba(155, 185, 232, 0.14);
+    }
+}
