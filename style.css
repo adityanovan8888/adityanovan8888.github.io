@@ -1,1 +1,3 @@
+/* Keep the existing site layout stylesheet local to this repository's pinned source. */
 @import url("https://raw.githubusercontent.com/novanfaza/novanfaza.github.io/e01cf707bc6b8f31eabc5bacf96c547b506794e9/style.css");
+@import url("theme.css");
