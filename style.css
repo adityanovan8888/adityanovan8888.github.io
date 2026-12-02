@@ -1,22 +1,2 @@
-/* Keep the current reference layout, then use the repository's existing profile photo as the navbar avatar. */
+/* Keep the reference layout stylesheet and blue color palette. */
 @import url("https://raw.githubusercontent.com/novanfaza/novanfaza.github.io/d5462184af830500d60e238dd442b44afde38c1e/style.css");
-
-.logo-icon {
-    flex: 0 0 38px;
-    width: 38px;
-    height: 38px;
-    overflow: hidden;
-    border-radius: 50%;
-    background: url("assets/img/profile.jpeg") center 32% / cover no-repeat;
-    color: transparent;
-    font-size: 0;
-    line-height: 0;
-}
-
-@media (max-width: 576px) {
-    .logo-icon {
-        flex-basis: 30px;
-        width: 30px;
-        height: 30px;
-    }
-}
